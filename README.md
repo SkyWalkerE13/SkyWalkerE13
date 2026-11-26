@@ -5,9 +5,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=140&color=0:090014,50:6a00f4,100:00f0ff&text=WAKE%20UP,%20BUILDER&fontColor=ffffff&fontSize=34&animation=fadeIn" width="100%" alt="Neon cyberpunk banner"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=flat-square&logo=github&logoColor=00f0ff)](https://github.com/YOUR_GITHUB_USERNAME)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0d0221?style=flat-square&logo=vercel&logoColor=ff2a6d)](https://your-portfolio-link)
-[![Telegram](https://img.shields.io/badge/Telegram-0d0221?style=flat-square&logo=telegram&logoColor=00f0ff)](https://t.me/your_username)
+[![GitHub](https://img.shields.io/badge/GitHub-0d0221?style=flat-square&logo=github&logoColor=00f0ff)](https://github.com/SkyWalkerE13)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0d0221?style=flat-square&logo=vercel&logoColor=ff2a6d)]([https://your-portfolio-link](https://my-portfolio-olive-tau-84.vercel.app/))
+[![Telegram](https://img.shields.io/badge/Telegram-0d0221?style=flat-square&logo=telegram&logoColor=00f0ff)](https://t.me/VCR_2077)
 
 *Building practical software at the intersection of web development, AI, and automation.*
 
